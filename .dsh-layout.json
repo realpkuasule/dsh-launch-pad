@@ -1,0 +1,42 @@
+{
+  "schema": "dsh-layout/1",
+  "profile": "custom",
+  "name": "dsh-launch-pad",
+  "created": "2026-11-13T16:18:59+09:00",
+  "roles": {
+    "core": "lib",
+    "docs": "skill",
+    "template": "plugin",
+    "tools": "tools"
+  },
+  "required_root": [
+    "README.md",
+    "AGENTS.md",
+    ".gitignore",
+    "TASK.json",
+    "CHANGELOG.jsonl",
+    ".dsh-layout.json"
+  ],
+  "root_files": [
+    "package.json",
+    "cordis.patch.yml",
+    "LICENSE",
+    ".dsh-services.yml.example"
+  ],
+  "dir_readmes": [],
+  "tracking": {
+    "deliverables_mode": "tracked",
+    "ignore_globs": [
+      "node_modules/",
+      ".venv/",
+      "dist/",
+      "build/",
+      "out/",
+      "coverage/",
+      ".next/",
+      "target/",
+      ".pytest_cache/",
+      "__pycache__/"
+    ]
+  }
+}
